@@ -1,5 +1,10 @@
-# 💫 About Me:
-🔭 I’m currently working on LLM's<br>👯 I’m looking to collaborate on OPEN SOURCE<br>🤝<br>🌱 I’m currently working on problem Solving<br>💬 Ask me about Anything<br>⚡ Fun fact I'm a spiderman
+# 💫 About Me
+
+🚀 I’m a passionate **Web Developer** exploring the cutting edge of **AI agentic workflows** and **LLM integrations** in modern web applications.  
+🧠 I thrive on **problem-solving** and enjoy building scalable, intelligent solutions that merge backend logic with elegant frontend experiences.  
+🌍 I’m actively seeking opportunities to contribute to **open-source projects** and collaborate with innovative minds in the AI and dev communities.  
+💬 Feel free to reach out—I'm always open to discussing ideas, code, or cool tech!  
+📍![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
 
 
 # 💻 Tech Stack:
