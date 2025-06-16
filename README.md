@@ -1,4 +1,3 @@
-# 💫 About Me:
 ## 💫 About Me<br><br>🔭 I’m currently working on building intelligent web applications powered by LLMs, agentic workflows, and automation.<br><br>👯 I’m looking to collaborate on open-source projects related to full-stack development, AI tooling, or LLM-based solutions.<br><br>🤝 I’m looking for help with fine-tuning language models and scaling AI workflows in production environments.<br><br>🌱 I’m currently learning about multi-agent systems, advanced prompt engineering, and system design for AI-first apps.<br><br>💬 Ask me about web development, AI integration in apps, problem-solving strategies, or building with Next.js + Node.js + LLMs.<br><br>
 
 
