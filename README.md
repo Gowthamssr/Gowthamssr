@@ -22,12 +22,6 @@
 
 ---
 
-## 🧠 Contribution Heatmap
-
-[![Gowtham's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Gowthamssr&theme=github-dark&hide_border=true)](https://github.com/Gowthamssr)
-
----
-
 ## 🏆 GitHub Trophies
 
 ![](https://github-profile-trophy.vercel.app/?username=Gowthamssr&theme=radical&no-frame=false&no-bg=false&margin-w=4)
