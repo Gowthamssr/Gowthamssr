@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Gowthzz
+# Hi there 👋, I'm Gowtham SSR
 
 🔭 Building **intelligent full-stack applications** powered by **LLMs and AI workflows**  
 🌱 Learning **multi-agent systems, scalable AI architectures, DSA, and chatbot development**  
@@ -27,18 +27,22 @@
 | Project | Tech Stack | Description |
 |--------|------------|-------------|
 | ![Transaction Chatbot](https://img.shields.io/badge/Transaction_Chatbot-Node.js-blue) | Node.js, PostgreSQL, ClickHouse, LLM | AI-powered warehouse transaction analysis, vector search & RAG pipelines |
+| ![Lyric Wave](https://img.shields.io/badge/Lyric_Wave-React/Node.js-blueviolet) | React, Node.js | Real-time synchronized lyrics app |
+| ![AI Image Editor](https://img.shields.io/badge/AI_Image_Editor-Python/React-green) | Python, React, OpenAI | AI-powered image editing & enhancement |
+| ![Blog App](https://img.shields.io/badge/AI_Blog_App-Next.js/Node.js-orange) | Next.js, Node.js, OpenAI | AI-assisted blog content creation & publishing |
+| ![Facile PDF Summarizer](https://img.shields.io/badge/Facile_PDF_Summarizer-Python/LLM-red) | Python, LLM | Summarizes PDF documents efficiently using AI |
 
-> More projects: [GitHub Repositories](https://github.com/Gowthamssr)
+> More projects: [gowthanssr.tech/projects](https://gowthanssr.tech/projects)
 
 ---
 
 ## 📊 GitHub Stats
 
-![Gowthamssr's GitHub stats](https://github-readme-stats.vercel.app/api?username=Gowthamssr&theme=radical&show_icons=true&count_private=true)  
+![Gowtham SSR's GitHub stats](https://github-readme-stats.vercel.app/api?username=Gowthamssr&theme=default&show_icons=true&count_private=true)  
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gowthamssr&theme=radical&layout=compact)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gowthamssr&theme=default&layout=compact)  
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Gowthamssr&theme=radical)
+![GitHub Fork & PR Activity](https://github-contributor-stats.vercel.app/api?username=Gowthamssr&limit=5&theme=default&forks=true)
 
 ---
 
@@ -54,10 +58,11 @@
 
 ---
 
-## 📫 Connect with Me
+## 🌐 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gowtham-ssr-1a5858280/)  
-[![Gmail](https://img.shields.io/badge/Email-D14836.svg?logo=gmail&logoColor=white)](mailto:gowthamssr0@gmail.com)
+[![Gmail](https://img.shields.io/badge/Email-D14836.svg?logo=gmail&logoColor=white)](mailto:gowthamssr0@gmail.com)  
+[![Portfolio](https://img.shields.io/badge/Portfolio-gowthanssr.tech-00BFFF)](https://gowthanssr.tech)
 
 ---
 
