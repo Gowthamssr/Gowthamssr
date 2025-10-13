@@ -10,9 +10,9 @@
 ## 🌟 Skills & Expertise
 
 ### 💻 Programming & Development
-- **Languages:** Java, JavaScript (Node.js, React, Next.js), Python, Golang  
-- **Frameworks & Tools:** MERN Stack, Flutter, FastAPI, PostgreSQL, ClickHouse, Docker, Superset  
-- **AI & ML:** OpenAI APIs, Gemini API, Llama/Whisper, RAG pipelines, NLP, Chatbot development  
+- **Languages:** Java, JavaScript (Node.js, React, Next.js), Python  
+- **Frameworks & Tools:** MERN Stack, React Native, PostgreSQL, ClickHouse, Docker, Superset  
+- **AI & ML:** OpenAI APIs, Gemini API, RAG pipelines, Chatbot development  
 
 ### 🔧 Focus Areas
 - AI-first **chatbots & multi-agent systems**  
