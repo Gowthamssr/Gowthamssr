@@ -1,5 +1,6 @@
 # Hi there 👋, I'm Gowtham SSR
 
+Software Engineer at DAZN (CRM) | TypeScript, Python, AWS, Kafka
 🔭 Building **intelligent full-stack applications** powered by **LLMs and AI workflows**  
 🌱 Learning **multi-agent systems, scalable AI architectures, DSA, and chatbot development**  
 💬 Ask me about **AI integrations, prompt engineering, and full-stack AI tools**  
