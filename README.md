@@ -1,6 +1,6 @@
 # Hi, I'm Gowtham SSR 👋
 
-**Software Engineer at DAZN (CRM)** building backend services with TypeScript, Python and AWS.
+**Software Engineer at DAZN (CRM & CDP)** building backend services with TypeScript, Python and AWS.
 
 I'm interested in backend engineering, system design and LLM-powered applications.
 
@@ -9,14 +9,14 @@ I'm interested in backend engineering, system design and LLM-powered application
 - **Languages:** TypeScript, JavaScript, Python, Java, SQL
 - **Backend:** Node.js, FastAPI, Kafka
 - **Frontend:** React, Next.js
-- **Cloud & DevOps:** AWS , Terraform, Docker
-- **Databases:** PostgreSQL, Snowflake ,  ClickHouse 
+- **Cloud & DevOps:** AWS (Lambda, ECS, SQS), Terraform, Docker
+- **Databases:** PostgreSQL, Snowflake, ClickHouse
 
 ## Featured Projects
 
 | Project | Description |
 |---|---|
-| [Vendor Bot](https://github.com/Gowthamssr/Vendor_Bot) | Sales insights for vendors | (Vector Embeddings , LLM's , RAG pipeline ) 
+| [Vendor Bot](https://github.com/Gowthamssr/Vendor_Bot) | Sales insights for vendors using vector embeddings, LLMs and a RAG pipeline |
 | [Facile](https://github.com/Gowthamssr/Facile) | PDF summarizer using LLMs |
 | [LyriWave](https://github.com/Gowthamssr/LyriWave) | Music player |
 | [Image Editor](https://github.com/Gowthamssr/ImageEditor) | AI-powered image editing |
@@ -36,4 +36,4 @@ I'm interested in backend engineering, system design and LLM-powered application
 
 ---
 
-**Let’s build AI-first solutions together!** 🚀
+**Open to collaborating on backend and AI projects.** 🚀
