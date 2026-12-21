@@ -25,16 +25,14 @@ I'm interested in backend engineering, system design and LLM-powered application
 
 - **freeCodeCamp:** fixed an incorrect API route in the setup docs ([PR #965](https://github.com/freeCodeCamp/contribute/pull/965))
 
-## Connect
-
-[Portfolio](https://gowthamssr.tech) · [LinkedIn](https://www.linkedin.com/in/gowtham-ssr-1a5858280/) · [LeetCode](https://leetcode.com/u/Gowthamssr) · [Email](mailto:gowthamssr0@gmail.com)
 ---
 
 ## 🌐 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gowtham-ssr-1a5858280/)  
-[![Gmail](https://img.shields.io/badge/Email-D14836.svg?logo=gmail&logoColor=white)](mailto:gowthamssr0@gmail.com)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-gowthanssr.tech-00BFFF)](https://gowthanssr.tech)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gowthamssr.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gowtham-ssr-1a5858280/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Gowthamssr)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gowthamssr0@gmail.com)
 
 ---
 
